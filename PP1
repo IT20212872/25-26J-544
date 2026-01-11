@@ -1,0 +1,160 @@
+# Smart Greenhouse System for Anthurium Cultivation
+
+## PP1 Presentation – IT Checklist 1
+
+---
+
+## Project Information
+- **Project Title:** Smart Greenhouse System for Anthurium Cultivation  
+- **Student Name:** Pabasara S.M.L  
+- **Student ID:** IT20212872  
+- **Batch:** 25-26J-544  
+- **Specialization:** Information Technology  
+
+---
+
+## Introduction
+Anthurium is a high-value ornamental plant widely cultivated in Sri Lanka’s floriculture industry.  
+Traditional cultivation methods require continuous manual monitoring of temperature, humidity, soil moisture, and light. These manual processes often lead to inconsistent plant growth and reduced productivity.
+
+With the advancement of **IoT and AI technologies**, agriculture can move towards automation and data-driven decision-making. This project proposes a **Smart Greenhouse System** that maintains optimal growing conditions and predicts plant health to improve both quality and yield.
+
+---
+
+## Background
+- Floriculture contributes significantly to Sri Lanka’s export earnings and employment.
+- Anthurium cultivation requires controlled environmental conditions.
+- Most farmers rely on manual observation, reducing efficiency.
+- Smart agriculture solutions using IoT and AI are still limited for ornamental plants in Sri Lanka.
+
+---
+
+## Problem Statement
+- Labor-intensive manual monitoring  
+- Inconsistent environmental conditions  
+- Limited access to affordable smart greenhouse solutions  
+- Lack of real-time data for optimization  
+- Resource wastage (water, fertilizer, energy)  
+- Poor scalability for small-scale farmers  
+
+---
+
+## Research Questions
+- How can IoT devices automatically monitor environmental conditions?
+- How does IoT + AI improve Anthurium growth and flowering?
+- How accurate and reliable is the automated system?
+- Can the system reduce resource wastage?
+- How scalable and user-friendly is the system?
+
+---
+
+## Objectives
+
+### Main Objective
+Design and implement a **Smart Greenhouse System using IoT and AI** to automate monitoring and control of environmental conditions for Anthurium cultivation.
+
+### Sub Objectives
+- Real-time environmental monitoring  
+- Automated irrigation, ventilation, and lighting  
+- AI-based growth and stress prediction  
+- Improved resource efficiency  
+- User-friendly dashboard for monitoring  
+- System evaluation and validation  
+
+---
+
+## Methodology
+1. Requirement Analysis & Literature Review  
+2. System Design (Hardware + Software)  
+3. Prototype Development  
+4. Data Collection  
+5. AI Model Training  
+6. Automation & Monitoring  
+7. Evaluation and Comparison  
+
+---
+
+## Research Gap
+- Existing systems focus on vegetables, not ornamental plants.
+- High cost and lack of affordability.
+- Limited automation and AI-based prediction.
+- Minimal integration of IoT with computer vision.
+- Lack of localized smart floriculture systems in Sri Lanka.
+
+---
+
+## Technologies Used
+
+### Hardware
+- Arduino UNO / ESP32  
+- DHT22 (Temperature & Humidity Sensor)  
+- Soil Moisture Sensor  
+- BH1750 Light Sensor  
+- Relay Module  
+- Water Pump  
+- Cooling Fan  
+- LED Grow Light  
+
+### Software
+- Arduino IDE  
+- Python  
+- TensorFlow  
+- OpenCV  
+
+### Cloud & Dashboard
+- Firebase / ThingSpeak  
+- Flask Web Dashboard  
+
+---
+
+## Expected Outcomes
+- Reduced human intervention  
+- Real-time monitoring and control  
+- AI-based growth prediction  
+- Improved water and energy efficiency  
+- Cost-effective and sustainable greenhouse solution  
+
+---
+
+## Evaluation Plan
+- Compare smart and traditional greenhouse results  
+- Measure resource efficiency  
+- Analyze AI prediction accuracy  
+- Collect user feedback  
+
+---
+
+## Estimated Budget
+| Component | Cost (LKR) |
+|---------|-----------|
+| Arduino UNO / ESP32 | 4,000 |
+| DHT22 Sensor | 1,800 |
+| Soil Moisture Sensor | 1,000 |
+| Light Sensor (BH1750) | 1,500 |
+| Relay Module & Pump | 3,500 |
+| LED Grow Light | 2,000 |
+| Power Supply & Wiring | 1,500 |
+| Mini Greenhouse Materials | 6,000 |
+| **Total** | **21,300** |
+
+---
+
+## Repository Contents
+- README.md  
+- Source Code  
+- System Diagrams  
+- Documentation  
+
+---
+
+## References
+Refer to the PP1 presentation reference list for academic sources related to IoT, AI, and smart agriculture.
+
+---
+
+## Status
+📌 **PP1 – Proposal Stage**
+
+---
+
+Thank You
